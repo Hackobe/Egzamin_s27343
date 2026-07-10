@@ -39,7 +39,7 @@ namespace Egzamin_s27343.Migrations
                         .HasColumnType("int");
 
                     b.Property<DateTime>("PublishDate")
-                        .HasColumnType("datetime2");
+                        .HasColumnType("datetime");
 
                     b.HasKey("IdAlbum");
 

@@ -54,6 +54,7 @@ public class MusicDbContext : DbContext
                 .IsRequired();
 
             entity.Property(e => e.PublishDate)
+                .HasColumnType("datetime")
                 .IsRequired();
 
             entity.HasOne(e => e.MusicLabel)
