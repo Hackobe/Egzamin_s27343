@@ -9,6 +9,7 @@ builder.Services.AddControllers();
 builder.Services.AddDbContext<MusicDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 builder.Services.AddScoped<IAlbumService, AlbumService>();
+builder.Services.AddScoped<IMusicianService, MusicianService>();
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
